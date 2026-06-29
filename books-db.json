@@ -1,0 +1,451 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "year": 1997,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "reviews": [
+        {
+          "rating": 5,
+          "note": "sangat baiki"
+        },
+        {
+          "rating": 1,
+          "note": "jelek"
+        },
+        {
+          "rating": 4,
+          "note": "fjfjdf"
+        },
+        {
+          "rating": 4,
+          "note": "halo"
+        },
+        {
+          "rating": 1,
+          "note": "tidak suka",
+          "status": "approved"
+        }
+      ],
+      "approvalStatus": "none",
+      "borrowedAt": ""
+    },
+    {
+      "id": "3",
+      "title": "The Way of Kings",
+      "author": "Brandon Sanderson",
+      "year": 2010,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "approvalStatus": "none",
+      "borrowedAt": "",
+      "reviews": []
+    },
+    {
+      "id": "4",
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "year": 1996,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "approvalStatus": "none",
+      "reviews": [],
+      "borrowedAt": ""
+    },
+    {
+      "id": "5",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "year": 2007,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "6",
+      "title": "Percy Jackson: The Lightning Thief",
+      "author": "Rick Riordan",
+      "year": 2005,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1610116306796-6ebd3051c330?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "7",
+      "title": "The Chronicles of Narnia",
+      "author": "C.S. Lewis",
+      "year": 1950,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "8",
+      "title": "American Gods",
+      "author": "Neil Gaiman",
+      "year": 2001,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "9",
+      "title": "The Blade Itself",
+      "author": "Joe Abercrombie",
+      "year": 2006,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "10",
+      "title": "Mistborn: The Final Empire",
+      "author": "Brandon Sanderson",
+      "year": 2006,
+      "category": "Fantasy",
+      "image": "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "11",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "year": 1965,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "12",
+      "title": "Neuromancer",
+      "author": "William Gibson",
+      "year": 1984,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "borrowedAt": ""
+    },
+    {
+      "id": "13",
+      "title": "Foundation",
+      "author": "Isaac Asimov",
+      "year": 1951,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "14",
+      "title": "Hyperion",
+      "author": "Dan Simmons",
+      "year": 1989,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "15",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "year": 2011,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "16",
+      "title": "Ender's Game",
+      "author": "Orson Scott Card",
+      "year": 1985,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "17",
+      "title": "Snow Crash",
+      "author": "Neal Stephenson",
+      "year": 1992,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "18",
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "year": 1932,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "19",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "year": 2021,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "20",
+      "title": "The Left Hand of Darkness",
+      "author": "Ursula K. Le Guin",
+      "year": 1969,
+      "category": "Sci-Fi",
+      "image": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "21",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "year": 2011,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "approvalStatus": "none",
+      "reviews": [],
+      "borrowedAt": ""
+    },
+    {
+      "id": "22",
+      "title": "The Guns of August",
+      "author": "Barbara W. Tuchman",
+      "year": 1962,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "reviews": [
+        {
+          "rating": 5,
+          "note": "jfkdf"
+        }
+      ],
+      "borrowedAt": ""
+    },
+    {
+      "id": "23",
+      "title": "SPQR: A History of Ancient Rome",
+      "author": "Mary Beard",
+      "year": 2015,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "reviews": [
+        {
+          "rating": 4,
+          "note": "jfdjlfd"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "The Silk Roads",
+      "author": "Peter Frankopan",
+      "year": 2015,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "25",
+      "title": "Team of Rivals",
+      "author": "Doris Kearns Goodwin",
+      "year": 2005,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "26",
+      "title": "1776",
+      "author": "David McCullough",
+      "year": 2005,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "27",
+      "title": "The Rise and Fall of the Third Reich",
+      "author": "William L. Shirer",
+      "year": 1960,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "28",
+      "title": "Guns, Germs, and Steel",
+      "author": "Jared Diamond",
+      "year": 1997,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "29",
+      "title": "The Plantagenets",
+      "author": "Dan Jones",
+      "year": 2012,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "30",
+      "title": "Chernobyl: History of a Tragedy",
+      "author": "Serhii Plokhy",
+      "year": 2018,
+      "category": "History",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "31",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "32",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year": 1960,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "borrowedAt": ""
+    },
+    {
+      "id": "33",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "year": 1951,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "borrowedAt": ""
+    },
+    {
+      "id": "34",
+      "title": "Norwegian Wood",
+      "author": "Haruki Murakami",
+      "year": 1987,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=500",
+      "isAvailable": true,
+      "borrowDuration": "",
+      "reviews": [
+        {
+          "rating": 4,
+          "note": "oko"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "year": 1988,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "36",
+      "title": "Normal People",
+      "author": "Sally Rooney",
+      "year": 2018,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "37",
+      "title": "The Shadow of the Wind",
+      "author": "Carlos Ruiz Zafon",
+      "year": 2001,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "38",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "year": 1866,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "39",
+      "title": "A Thousand Splendid Suns",
+      "author": "Khaled Hosseini",
+      "year": 2007,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    },
+    {
+      "id": "40",
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "year": 2003,
+      "category": "Fiction",
+      "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500",
+      "isAvailable": true,
+      "borrowDuration": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
